@@ -7,7 +7,7 @@
 [![Location](https://img.shields.io/badge/Esch--sur--Alzette-Luxembourg-111827?style=flat-square&logo=googlemaps&logoColor=white)](https://www.uni.lu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrii-khrystosenko-84ab59434/)
 [![Upwork](https://img.shields.io/badge/Upwork-5.0%E2%98%85%20Freelancer-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01934830b4314678f6)
-[![App Store](https://img.shields.io/badge/App%20Store-Amour%20App-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/amour-sexual-life-tracker/id6751347029)
+[![App Store](https://img.shields.io/badge/iOS%20App-Amour%20Preview-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://amour-sexual-life-tracker.appstor.io/)
 [![Email](https://img.shields.io/badge/Email-andrii.khrystosenko%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:andrii.khrystosenko@gmail.com)
 
 </div>
@@ -17,7 +17,7 @@
 ### About Me
 
 - 🎓 Computer Science student at the **University of Luxembourg** (previously completed 3 years of Software Engineering at **Igor Sikorsky Kyiv Polytechnic Institute (KPI)**).
-- 🚀 Founder & Lead Developer of **[Amour](https://apps.apple.com/us/app/amour-sexual-life-tracker/id6751347029)** (live on the Apple App Store), built with React Native, Expo, TypeScript & Apple HealthKit.
+- 🚀 Founder & Lead Developer of **Amour** ([App Store Archive](https://amour-sexual-life-tracker.appstor.io/) · [Web Preview](https://amour-sexual-wellness2222.lovable.app)), built with React Native, Expo, TypeScript & Apple HealthKit.
 - 🛠️ 4+ years building production **Python backends, REST APIs, RPA/automation bots, web platforms, and mobile apps** (50+ delivered client projects, 5.0★ on Upwork).
 - 🖥️ Experienced in **Linux server administration, VPS/VDS deployment**, reverse proxies, databases (`PostgreSQL`, `MongoDB`), and **Google Cloud / Kubernetes**.
 - 🤝 Former **Volunteer Software Developer** at the **IT Department of the Student Council of KPI** (`sc.kpi.ua`), building campus digital tools and student-facing bots.
@@ -65,7 +65,7 @@
 | **[vanish-liquid-glass](https://github.com/digitaleinc/vanish-liquid-glass)** | `Python` · `ModernGL` · `GLSL` · `FFmpeg` | Procedural GPU-shader video & stereo audio rendering engine with JSON-driven motion planning. |
 | **[Mini-Licenses-Checker](https://github.com/digitaleinc/Mini-Licenses-Checker)** | `Python` · `FastAPI` · `Telegram API` | Scalable backend API for Python license verification & OTA updates managed in real time via Telegram bot. |
 | **[Check-Crypto-API](https://github.com/digitaleinc/Check-Crypto-API)** ⭐ | `Python` · `TronScan API` · `Telegram` | USDT TRC20 transaction monitoring service and Telegram bot. |
-| **[Amour (iOS App Store)](https://apps.apple.com/us/app/amour-sexual-life-tracker/id6751347029)** | `React Native` · `Expo` · `TypeScript` | Production iOS app with Apple HealthKit integration, SecureStore, and Mixpanel analytics *(private source)*. |
+| **Amour (iOS App)** ([Archive](https://amour-sexual-life-tracker.appstor.io/) · [Web](https://amour-sexual-wellness2222.lovable.app)) | `React Native` · `Expo` · `TypeScript` | Production iOS app with Apple HealthKit integration, SecureStore, and Mixpanel analytics *(private source)*. |
 
 ---
 
